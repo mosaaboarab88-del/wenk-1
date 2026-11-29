@@ -1,0 +1,336 @@
+// Shared campus dataset for Al-Hussein Bin Talal University (AHU).
+// Coordinates are imported directly from the official project digital map without modification.
+// Missing fields (coords, photos, departments, services) are intentionally left null/omitted rather than invented.
+window.CATS = {
+  all: { ar: "الكل", en: "All" },
+  college: { ar: "الكليات", en: "Colleges" },
+  admin: { ar: "الخدمات الإدارية", en: "Administrative services" },
+  lab: { ar: "المختبرات", en: "Laboratories" },
+  public: { ar: "المرافق العامة", en: "Public facilities" },
+  food: { ar: "المطاعم والكفتيريات", en: "Restaurants & cafeterias" }
+};
+
+window.CAMPUS = [
+  {
+    id: "it",
+    cat: "college",
+    ar: "كلية تكنولوجيا المعلومات",
+    en: "College of Information Technology",
+    img: "it.jpg",
+    desc: "إحدى كليات الجامعة، تُعنى بتخصصات تكنولوجيا المعلومات والحوسبة.",
+    descEn: "One of the university's colleges, focused on information technology and computing.",
+    lat: 30.265823,
+    lng: 35.681142
+  },
+  {
+    id: "engineering",
+    cat: "college",
+    ar: "كلية الهندسة",
+    en: "College of Engineering",
+    img: "engineering.jpg",
+    desc: "كلية الهندسة، وهي الكلية الوحيدة في جنوب المملكة التي تمنح درجة الماجستير في تخصصاتها.",
+    descEn: "The College of Engineering, the only college in southern Jordan granting a Master's degree in its disciplines.",
+    lat: 30.265069,
+    lng: 35.681447
+  },
+  {
+    id: "science",
+    cat: "college",
+    ar: "كلية العلوم",
+    en: "College of Science",
+    img: "science.jpg",
+    desc: "كلية العلوم الأساسية والتطبيقية في الحرم الجامعي.",
+    descEn: "The College of Science on the university campus.",
+    lat: 30.266003,
+    lng: 35.681946
+  },
+  {
+    id: "nursing",
+    cat: "college",
+    ar: "كلية الأميرة عائشة بنت الحسين للتمريض والعلوم الصحية",
+    en: "Princess Aisha Bint Al-Hussein College of Nursing & Health Sciences",
+    img: "nursing.jpg",
+    desc: "كلية التمريض والعلوم الصحية، وتحمل اسم الأميرة عائشة بنت الحسين.",
+    descEn: "The nursing and health sciences college, named after Princess Aisha Bint Al-Hussein.",
+    lat: 30.268025,
+    lng: 35.68137
+  },
+  {
+    id: "arts",
+    cat: "college",
+    ar: "كلية الآداب",
+    en: "College of Arts",
+    img: "arts.jpg",
+    desc: "كلية الآداب والعلوم الإنسانية في الجامعة.",
+    descEn: "The university's College of Arts.",
+    lat: 30.268066,
+    lng: 35.680773
+  },
+  {
+    id: "law",
+    cat: "college",
+    ar: "كلية القانون",
+    en: "College of Law",
+    img: "",
+    desc: "كلية القانون في الحرم الجامعي.",
+    descEn: "The College of Law on the university campus.",
+    lat: 30.266338,
+    lng: 35.681198
+  },
+  {
+    id: "education",
+    cat: "college",
+    ar: "كلية العلوم التربوية",
+    en: "Faculty of Educational Sciences",
+    img: "education.jpg",
+    desc: "كلية العلوم التربوية في الحرم الجامعي.",
+    descEn: "The Faculty of Educational Sciences on the university campus.",
+    lat: 30.266716,
+    lng: 35.680468
+  },
+  {
+    id: "business",
+    cat: "college",
+    ar: "كلية إدارة الأعمال والاقتصاد",
+    en: "College of Business Administration and Economics",
+    img: "business.jpg",
+    desc: "كلية إدارة الأعمال والاقتصاد في الجامعة.",
+    descEn: "The university's College of Business Administration and Economics.",
+    lat: 30.266726,
+    lng: 35.681942
+  },
+  {
+    id: "petra",
+    cat: "college",
+    ar: "كلية البترا للسياحة والآثار",
+    en: "Petra College for Tourism and Archaeology",
+    img: "",
+    desc: "تقع في وادي موسى ضمن جامعة الحسين بن طلال.",
+    descEn: "Located in Wadi Musa, part of Al-Hussein Bin Talal University.",
+    lat: null,
+    lng: null
+  },
+  {
+    id: "presidency",
+    cat: "admin",
+    ar: "رئاسة الجامعة",
+    en: "University Presidency",
+    img: "presidency.jpg",
+    desc: "مبنى رئاسة الجامعة والإدارة العليا.",
+    descEn: "The university presidency and central administration building.",
+    lat: 30.267023,
+    lng: 35.678258
+  },
+  {
+    id: "admission",
+    cat: "admin",
+    ar: "وحدة القبول والتسجيل",
+    en: "Admission and Registration Unit",
+    img: "admission.jpg",
+    desc: "الوحدة المسؤولة عن شؤون القبول والتسجيل الأكاديمي للطلبة.",
+    descEn: "The unit responsible for student admission and academic registration.",
+    lat: 30.267651,
+    lng: 35.678377
+  },
+  {
+    id: "studentaffairs",
+    cat: "admin",
+    ar: "عمادة شؤون الطلبة",
+    en: "Deanship of Student Affairs",
+    img: "student-affairs.jpg",
+    desc: "العمادة المعنية بالخدمات والأنشطة الطلابية داخل الجامعة.",
+    descEn: "The deanship overseeing student services and campus activities.",
+    lat: 30.267667,
+    lng: 35.678898
+  },
+  {
+    id: "finance",
+    cat: "admin",
+    ar: "وحدة الشؤون المالية",
+    en: "Financial Affairs Unit",
+    img: "finance.jpg",
+    desc: "الوحدة المعنية بالمعاملات والرسوم المالية الجامعية.",
+    descEn: "The unit handling university financial transactions and tuition services.",
+    lat: 30.268773,
+    lng: 35.682004
+  },
+  {
+    id: "record",
+    cat: "lab",
+    ar: "مركز بحوث وتطوير الطاقة المتجددة",
+    en: "Renewable Energy Research & Development Center (RERDC)",
+    img: "record.jpg",
+    desc: "مركز متخصص لأبحاث وتطوير الطاقة المتجددة داخل الحرم الجامعي.",
+    descEn: "A specialized center for renewable energy research and development on campus.",
+    lat: 30.265874,
+    lng: 35.677133,
+    sourceCat: "كليات",
+    flag: "Not a college; mapped under Laboratories pending confirmation"
+  },
+  {
+    id: "library",
+    cat: "public",
+    ar: "مكتبة الأمير الحسين بن عبدالله",
+    en: "Prince Al-Hussein bin Abdullah Library",
+    img: "library.jpg",
+    desc: "المكتبة المركزية في الجامعة، وتحمل اسم الأمير الحسين بن عبدالله.",
+    descEn: "The university's central library, named after Prince Al-Hussein bin Abdullah.",
+    lat: 30.267041,
+    lng: 35.680672,
+    sourceCat: "مرافق تعليمية"
+  },
+  {
+    id: "jordanhall",
+    cat: "public",
+    ar: "قاعة الأردن المتعددة الأغراض",
+    en: "Jordan Multipurpose Hall",
+    img: "jordan-hall.jpg",
+    desc: "قاعة متعددة الأغراض لاستضافة الفعاليات والمناسبات الجامعية.",
+    descEn: "A multipurpose hall for university events and ceremonies.",
+    lat: 30.267041,
+    lng: 35.679093,
+    sourceCat: "مرافق الفعاليات والانشطة"
+  },
+  {
+    id: "teaching1",
+    cat: "public",
+    ar: "مجمع قاعات التدريس 1",
+    en: "Teaching Halls Complex 1",
+    img: "teaching-complex-1.jpg",
+    desc: "مجمع يضم قاعات تدريس لمختلف مساقات الجامعة.",
+    descEn: "A complex housing lecture halls across university courses.",
+    lat: 30.265315,
+    lng: 35.68057,
+    sourceCat: "مجمعات وقاعات"
+  },
+  {
+    id: "teaching2",
+    cat: "public",
+    ar: "مجمع قاعات التدريس 2",
+    en: "Teaching Halls Complex 2",
+    img: "teaching-complex-2.jpg",
+    desc: "مجمع يضم قاعات تدريس ومختبرات مركزية في الجامعة.",
+    descEn: "A complex housing teaching halls on campus.",
+    lat: 30.267845,
+    lng: 35.681927,
+    sourceCat: "مجمعات وقاعات"
+  },
+  {
+    id: "sportshall",
+    cat: "public",
+    ar: "الصالة الرياضية",
+    en: "Sports Hall",
+    img: "",
+    desc: "مرفق رياضي مخصص للأنشطة والفعاليات الرياضية داخل الحرم الجامعي.",
+    descEn: "A sports facility for athletic activities and campus events.",
+    lat: 30.266099,
+    lng: 35.679549,
+    sourceCat: "مرافق رياضية"
+  },
+  {
+    id: "clinic",
+    cat: "public",
+    ar: "عيادة الجامعة",
+    en: "University Clinic",
+    img: "",
+    desc: "العيادة الصحية التي تقدم الخدمات الطبية الأولية داخل الحرم الجامعي.",
+    descEn: "The campus health clinic providing primary medical services.",
+    lat: 30.267887,
+    lng: 35.67906,
+    sourceCat: "خدمات صحية"
+  },
+  {
+    id: "bookshop",
+    cat: "public",
+    ar: "بوك شوب",
+    en: "Bookshop",
+    img: "",
+    desc: "موقع خدمات طلابية وقرطاسية داخل الحرم الجامعي.",
+    descEn: "An on-campus student bookshop and stationery service point.",
+    lat: 30.265874,
+    lng: 35.680677,
+    sourceCat: "خدمات"
+  },
+  {
+    id: "fountain",
+    cat: "public",
+    ar: "نافورة المطاف",
+    en: "Al-Mataf Fountain",
+    img: "mataf-fountain.jpg",
+    desc: "معلم وساحة جلوس وسط الحرم الجامعي.",
+    descEn: "A landmark fountain and seating area in the campus courtyard.",
+    lat: 30.265466,
+    lng: 35.681254,
+    sourceCat: "مرافق ترفيهية"
+  },
+  {
+    id: "walkway",
+    cat: "public",
+    ar: "السيق (الممر المغطى)",
+    en: "Al-Siq (Covered Walkway)",
+    img: "covered-walkway.jpg",
+    desc: "ممر مشاة مظلل يربط مرافق الحرم الجامعي.",
+    descEn: "A shaded pedestrian walkway connecting campus facilities.",
+    lat: 30.26466,
+    lng: 35.678759,
+    sourceCat: "ممرات ومداخل"
+  },
+  {
+    id: "studentgate",
+    cat: "public",
+    ar: "بوابة الطلبة",
+    en: "Students' Gate",
+    img: "student-gate.jpg",
+    desc: "البوابة المخصصة لدخول الطلبة إلى الحرم الجامعي.",
+    descEn: "The campus gate designated for student entry.",
+    lat: 30.264592,
+    lng: 35.677511,
+    sourceCat: "ممرات ومداخل"
+  },
+  {
+    id: "flags",
+    cat: "public",
+    ar: "ساحة الأعلام",
+    en: "Flags Plaza",
+    img: "flags-plaza.jpg",
+    desc: "ساحة رئيسية داخل الحرم الجامعي.",
+    descEn: "A main plaza on the university campus.",
+    lat: null,
+    lng: null,
+    flag: "Coordinates missing from digital map"
+  },
+  {
+    id: "cafeteria",
+    cat: "food",
+    ar: "كفتيريا الطلبة",
+    en: "Student Cafeteria",
+    img: "cafeteria.jpg",
+    desc: "كفتيريا مخصصة لتقديم الوجبات والمشروبات للطلبة.",
+    descEn: "A cafeteria serving meals and drinks for students.",
+    lat: 30.267914,
+    lng: 35.680021
+  },
+  {
+    id: "albeik",
+    cat: "food",
+    ar: "كافتيريا البيك",
+    en: "Al-Beik Cafeteria",
+    img: "albeik-cafeteria.jpg",
+    desc: "كافتيريا داخل الحرم الجامعي تقدم الوجبات الخفيفة والمشروبات.",
+    descEn: "An on-campus cafeteria offering snacks and beverages.",
+    lat: 30.268072,
+    lng: 35.679892
+  },
+  {
+    id: "restaurant",
+    cat: "food",
+    ar: "مطاعم وحلويات",
+    en: "Restaurants & Sweets",
+    img: "restaurant.jpg",
+    desc: "مطاعم ومحلات حلويات داخل الحرم الجامعي.",
+    descEn: "Restaurants and sweets shops on campus.",
+    lat: null,
+    lng: null,
+    flag: "Coordinates missing from digital map"
+  }
+];

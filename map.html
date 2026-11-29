@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https://*.basemaps.cartocdn.com https://cdnjs.cloudflare.com; connect-src 'self'; frame-src https://www.google.com; frame-ancestors 'none'">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📍</text></svg>">
+  <title>وينك؟</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+</head>
+<body>
+  <header></header>
+  <main>
+    <div class="page-head">
+      <h1 id="t"></h1>
+      <p id="sub"></p>
+    </div>
+
+    <div class="map-toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="q" type="search" autocomplete="off">
+      </div>
+      <button id="locate-btn" type="button"></button>
+    </div>
+
+    <div id="map-res" class="search-results"></div>
+    <div id="chips" class="chips"></div>
+    <div id="map"></div>
+
+    <section class="nav-panel">
+      <h2 id="nav-title"></h2>
+      <div class="nav-controls">
+        <div class="field">
+          <label id="from-lbl" for="from"></label>
+          <select id="from"></select>
+        </div>
+        <div class="field">
+          <label id="to-lbl" for="to"></label>
+          <select id="to"></select>
+        </div>
+        <button id="go" class="p" type="button"></button>
+      </div>
+      <p id="msg" class="note" role="status"></p>
+    </section>
+
+    <section class="digital-map-card">
+      <div class="digital-map-head">
+        <h2 id="dmap-title"></h2>
+        <a id="dmap-link" class="btn" href="https://www.google.com/maps/d/u/0/edit?mid=1U3JG_3uwH80rmt4c6fqBK-mLOaDh6DY&usp=sharing" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <iframe title="خريطة وينك الرقمية" class="digital-map-frame" src="https://www.google.com/maps/d/embed?mid=1U3JG_3uwH80rmt4c6fqBK-mLOaDh6DY" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    </section>
+  </main>
+  <footer></footer>
+  <dialog></dialog>
+  <script src="data/campus.js"></script>
+  <script src="data/faq.js"></script>
+  <script src="data/config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

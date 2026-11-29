@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https://*.basemaps.cartocdn.com https://cdnjs.cloudflare.com; connect-src 'self'; frame-ancestors 'none'">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📍</text></svg>">
+  <title>وينك؟</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header></header>
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>وينك؟</h1>
+      <h2 id="slogan"></h2>
+      <p id="desc"></p>
+      <div class="hero-search">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="q" type="search" autocomplete="off">
+        </div>
+      </div>
+      <div id="res" class="search-results"></div>
+      <a id="cta" class="btn p cta-btn" href="map.html"></a>
+    </div>
+  </section>
+  <main>
+    <div id="qa" class="quick-grid"></div>
+  </main>
+  <footer></footer>
+  <dialog></dialog>
+  <script src="data/campus.js"></script>
+  <script src="data/faq.js"></script>
+  <script src="data/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
